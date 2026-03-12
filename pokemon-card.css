@@ -131,3 +131,22 @@ body {
   color: #b8860b;
   letter-spacing: 2px;
 }
+
+.mew-card {
+  background: linear-gradient(160deg, #ffdeeb, #f8a5c2, #f368e0);
+  border-color: #d63384;
+}
+
+.mew-card .card-image-container {
+  background-color: #fff0f6;
+  border-color: #d63384;
+}
+
+.mew-card .type-badge {
+  background-color: #f8a5c2;
+  border-color: #d63384;
+}
+
+.mew-card .card-rarity {
+  color: #d63384;
+}
